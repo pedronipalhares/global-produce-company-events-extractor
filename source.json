@@ -1,0 +1,25 @@
+{
+  "name": "Global · Produce company events",
+  "hosts": [
+    "data.sec.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "global_produce_company_events",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "GLOBAL_PRODUCE_PEER_FINANCIALS.csv",
+          "GLOBAL_PRODUCE_PEER_FINANCIALS_STATUS.csv",
+          "MISSION_PRODUCE_EVENTS.csv",
+          "MISSION_PRODUCE_EVENTS_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
